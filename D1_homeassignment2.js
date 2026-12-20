@@ -11,25 +11,65 @@ differently when printed.
 
 */
 //using var - printing inside and outside the block
-const browserVersion='chrome';
-function getBrowserVersion()
+//using var - printing inside and outside the block
+var browserVersion='chrome';
+function getBrowserVersion1()
 {
-    let browserVersion='firefox';
-var browser='edge';
-    if(browserVersion==='chrome')
+   // let browserVersion='firefox';
+
+    if(true)
     {
-       console.log("It is chrome browser",browserVersion);
+        var browserVersion='firefox';
+       console.log("inside block1 ", browserVersion);
+       console.log("It is firefox browser1",browserVersion);
     }
-    else if(browserVersion==='firefox')
-    {
-        console.log("It is firefox browser", browserVersion);
-    }
-    else{
-        console.log("It is edge browser", browser );
-    }
+    
+   console.log("outside block1 ", browserVersion);
 }
- getBrowserVersion();
-  console.log(" printing outside b1", browserVersion);
-  //console.log(" printing outside b3", browser);
+ getBrowserVersion1();
+  console.log(" printing outside funtion1", browserVersion);
+
+//------------------------------------------------
+
+  //using let - printing inside and outside the block
+let browserVersion1='chrome';
+function getBrowserVersion2()
+{
+   // let browserVersion='firefox';
+
+    if(true)
+    {
+        let browserVersion1='firefox';
+       console.log("inside block2 ", browserVersion1);
+       console.log("It is firefox browser2",browserVersion1);
+    }
+    
+   console.log("outside block2 ", browserVersion1);
+}
+ getBrowserVersion2();
+  console.log(" printing outside funtion2", browserVersion1);
+
+
+
+//--------------------------------------------------------
+
+//using const - printing inside and outside the block
+const browserVersion2='chrome';
+function getBrowserVersion3()
+{
+   // let browserVersion='firefox';
+
+    if(true)
+    {
+        const browserVersion2='firefox';
+       console.log("inside block 3", browserVersion2);
+       console.log("It is firefox browser3",browserVersion2);
+    }
+    
+   console.log("outside block 3", browserVersion2);
+}
+ getBrowserVersion3();
+  console.log(" printing outside funtion3", browserVersion2);
+
 
   
